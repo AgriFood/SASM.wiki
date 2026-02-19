@@ -29,7 +29,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 ***
 
 ## 1. BIN(IN,SDP)	National input supply parameters
-
+Input by parameter type; values determine the elements of dynamic sets INES and INFS.
 
 INFO from original GAMS data table:
 * Labor2 V-Gotaland kalk 2023.
@@ -38,7 +38,7 @@ INFO from original GAMS data table:
 ***
 
 ## 2. BIR(R,IR,SDP)	Regional input supply parameters
-
+Region by regional input by parameter type; values determine the elements of dynamic sets IRES and IRFS.
 
 INFO from original GAMS data table:		
 * Acreage 2018, eco in proportion to schare of arable land
@@ -63,7 +63,11 @@ INFO from original GAMS data table:
 ***
 
 ## 5. BISFA(SR,IS)	Subregional supply of fixed inputs
+Ancestor of:
+* BISF(R,SR,IS) Subegional input supply parameters
+* BIS(R,SR,IS,SDP) Subregional input supply
 
+Values determine the elements of dynamic sets ISES and ISFS.
 
 INFO from original GAMS data table:
 * Data from Jordbruksverket for 2020
@@ -71,7 +75,7 @@ INFO from original GAMS data table:
 ***
 
 ## 6. BMR(R,PR,TRD)	Import parameters for regional products
-
+Region by product by parameter.
 
 INFO from original GAMS data table:
 * Import price for grain and oilgrain is export price plus transport cost 1000 km					
@@ -86,39 +90,43 @@ INFO from original GAMS data table:
 ## 7. BPN(PN,SDP)	National product demand parameters				
 Product by parameter type; values determine the elements of dynamic sets PNED and PNFD.
 
-ENERBGR
-ENERCGR
-ENEROILG
-MISCRCPT
-DPTRANR
-CBONDING
-ECOSUB
-GACRSUB
-FORSUB
-CATTLESUB
-SOWHLTSUB
-ES3
-ES4
-ES5
-ES6
-NATSUB
-BIODIVSUB
-BIODIVSUB2
-BIODIVSUB3
-BIODIVSUBA
-BIODIVSUBF
-BIODIVSUBM
-BIODIVSUBG
-BIODIVSUBC
-BIODIVSUBS
+* ENERBGR
+* ENERCGR
+* ENEROILG
+* MISCRCPT
+* DPTRANR
+* CBONDING
+* ECOSUB
+* GACRSUB
+* FORSUB
+* CATTLESUB
+* SOWHLTSUB
+* ES3
+* ES4
+* ES5
+* ES6
+* NATSUB
+* BIODIVSUB
+* BIODIVSUB2
+* BIODIVSUB3
+* BIODIVSUBA
+* BIODIVSUBF
+* BIODIVSUBM
+* BIODIVSUBG
+* BIODIVSUBC
+* BIODIVSUBS
 
 
 INFO from original GAMS data table:					
-*Added 1.000 on the chalet pasture (fabodsbete) for the houses. Assumed 20 ha per house					
+* Added 1.000 on the chalet pasture (fabodsbete) for the houses. Assumed 20 ha per house					
 
 ***
 
 ## 8. BPRN(PR,SDP)	National data for regional product demand parameters
+Ancestor of:
+* BPR(R,PR,SDP)  Regional product demand parameters
+
+Values determine the elements of dynamic sets PRED and PRFD.
 
 INFO from original GAMS data table:
 * Notes: Elasticities are taken from USMP. Values rounded to the nearest tenth.  Dry milk					
@@ -132,6 +140,12 @@ INFO from original GAMS data table:
 ***
 
 ## 9. BPSI_SA(SA,PS)	Subregional prices of infinite elastic products
+Ancestor of:
+* BPSI(SR,PS) Subregional prices of infinite elastic products
+* BPS(R,SR,PS,SDP) Subregional product demand parameters
+Values determine the elements of dynamic sets PSED and PSFD.
+
+
 INFO from original GAMS data table:
 * COMPSUB is "kompensationsbidraget" (LFA
 
@@ -160,12 +174,15 @@ INFO from original GAMS data table:
 ***
 
 ## 13. ECR(R,CR,IP)	Unit input and product coef for regional processing activities
+Positive value implies net use and negative implies net production.
+
 INFO from original GAMS data table:
 * Notes: Data for oil grain are from JEM 1990:12; P-COST is the difference between sales value and the cost of oil grain; P-COST for dairy products are ATC from Hans Andersson.
 
 ***
 
 ## 14. ECR2(R,CR,IP)	Unit input and product coef for regional retail activities
+
 INFO from original GAMS data table:
 
 ***
