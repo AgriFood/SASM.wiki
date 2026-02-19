@@ -1,8 +1,9 @@
+data.xlsx is located in SASM\data\ and contains all data required to run SASM.
 This page serves as a reference for the tables in data.xlsx, including their structure, variables, definitions, and data sources.
 
 ## Contents
-1.  BIN(IN,SDP)  "National input supply parameters"
-1.  BIR(R,IR,SDP) "Regional input supply parameters"
+1.  BIN(IN,SDP)               "National input supply parameters"
+1.  BIR(R,IR,SDP)             "Regional input supply parameters"
 1.  BIRF(IR,R)                "Regional supply of fixed inputs"
 1.  BIRI(IR,R)                "Regional prices of inputs with infinite price elasticity"
 1.  BISFA(SR,IS)              "Subregional supply of fixed inputs"
