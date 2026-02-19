@@ -92,13 +92,21 @@ National products by parameter type.
 Values determine the elements of dynamic sets PNED and PNFD.
 
 ### National products (PN):
-| Item | Description |
-|------|
-> CAP income support
-* ECOSUB Subsidy for organic production: Mil SEK
-* GACRSUB General acreage subsidy: Mil SEK
-Basic Income Support for Sustainability (BISS)
-* FORSUB Acreage subsidy for forage: Mil SEK
+| Item | Description | Unit | Comment |
+|------|-------------|------|---------|
+| ECOSUB | Subsidy for organic production | Mil SEK | --- |
+| GACRSUB | Subsidy for organic production | Mil SEK | Basic Income Support for Sustainability (BISS) |
+| FORSUB | Acreage subsidy for forage | Mil SEK |---|
+| CATTLESUB  | Livestock subsidy for cattle | Mil SEK |Coupled Income Support (CIS)|
+|  |  | Mil SEK |---|
+|  |  | Mil SEK |---|
+|  |  | Mil SEK |---|
+|  |  | Mil SEK |---|
+|  |  | Mil SEK |---|
+|  |  | Mil SEK |---|
+
+
+
 * CATTLESUB Livestock subsidy for cattle: Mil SEK (Coupled Income Support, CIS)
 * SOWHLTSUB Livestock subsidy for sow health: Mil SEK
 * ES1 Eco scheme 1: Mil SEK
