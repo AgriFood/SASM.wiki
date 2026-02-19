@@ -1,0 +1,230 @@
+This page serves as a reference for the tables in data.xlsx, including their structure, variables, definitions, and data sources.
+
+## Contents
+1.  BIN(IN,SDP)  "National input supply parameters"
+1.  BIR(R,IR,SDP) "Regional input supply parameters"
+1.  BIRF(IR,R)                "Regional supply of fixed inputs"
+1.  BIRI(IR,R)                "Regional prices of inputs with infinite price elasticity"
+1.  BISFA(SR,IS)              "Subregional supply of fixed inputs"
+1.  BMR(R,PR,TRD)             "Import parameters for regional products"
+1.  BPN(PN,SDP)               "National product demand parameters"
+1.  BPRN(PR,SDP)              "National data for regional product demand parameters"
+1.  BPSI_SA(SA,PS)            "Subregional prices of infinite elastic products, by support area SA"
+1.  BXR(R,PR,TRD)             "Export parameters for regional products"
+1.  CONST(IP,AS)              "Constraints on crop rotation etc."
+1.  ECR(R,CR,IP)              "Unit input and product coef for regional processing activities"
+1.  ECR2(R,CR,IP)             "Unit input and product coef for regional retail activities"
+1.  ECR3(R,CR,IP)             "Unit input and product coef for regional production activities"
+1.  DT(RS,RD)                 "Distance from source region to destination region"
+1.  MANURE(AS,IP)
+1.  NSUB(AS,SR)               "Potential for national subsidies"
+1.  NUTRIENT(P,NUTX)          "Content of nutrients in products (KJ per 100g or g per 100g)"
+1.  POP(R)		         "Population separated in regions"
+1.  PRODCOEFC_SA(AS,IP,SA)    "Unit input and product coef for crop prod act by support areas"
+1.  PRODCOEFC2_PO(AS,IP,PO)   "Unit input and product coef for pesticide use by PO8"
+1.  PRODCOEFL_SA(AS,IP,SA)    "Unit input and product coef for livestock prod act by support areas"
+1.  UT(IP)                    "Unit transportation cost per 1000 kilometers";
+
+
+***
+
+## 1. BIN(IN,SDP)	National input supply parameters
+
+
+INFO from original GAMS data table:
+* Labor2 V-Gotaland kalk 2023.
+* Diesel from Lst V-goltland kalk 2019. Price reduced by 1,70 kr/l for tax repayment.
+* Plastic is include in other var cost. Only storage calculated for now.
+***
+
+## 2. BIR(R,IR,SDP)	Regional input supply parameters
+
+
+INFO from original GAMS data table:		
+* Acreage 2018, eco in proportion to schare of arable land
+* INCONVCOV & INCONVECOV are 0.700 + 0.500 from Other variable costs
+
+***
+
+## 3. BIRF(IR,R)	Regional supply of fixed inputs
+
+
+INFO from original GAMS data table:
+* Data from "Karta foradling o handel SASMREG.xlsx" and "Naringsinnehall livsmedel V7".
+* Regional distribution of game meat, fish and vegetables needs to be checked.
+
+***
+
+## 4. BIRI(IR,R)	Regional prices of inputs with infinite price elasticity
+
+INFO from original GAMS data table:
+* Data labor V-Gotaland kalk 2023 and NPK V-Gotaland kalk 2019.
+
+***
+
+## 5. BISFA(SR,IS)	Subregional supply of fixed inputs
+
+
+INFO from original GAMS data table:
+* Data from Jordbruksverket for 2020
+
+***
+
+## 6. BMR(R,PR,TRD)	Import parameters for regional products
+
+
+INFO from original GAMS data table:
+* Import price for grain and oilgrain is export price plus transport cost 1000 km					
+* Import price for rapeseed oil is EU market price 2017-2021 from OECD.					
+* Import price for cheese, butter and drymilk is EU market price 2017-2021 from OECD  plus					
+* transport cost 1000 km.					
+* Import price egg, beef, sheep, poutry and pork is market price 2017-2021 in Sweden. Data from					
+* LRF Uppfoljning					
+
+***
+
+## 7. BPN(PN,SDP)	National product demand parameters				
+Product by parameter type; values determine the elements of dynamic sets PNED and PNFD.
+
+ENERBGR
+ENERCGR
+ENEROILG
+MISCRCPT
+DPTRANR
+CBONDING
+ECOSUB
+GACRSUB
+FORSUB
+CATTLESUB
+SOWHLTSUB
+ES3
+ES4
+ES5
+ES6
+NATSUB
+BIODIVSUB
+BIODIVSUB2
+BIODIVSUB3
+BIODIVSUBA
+BIODIVSUBF
+BIODIVSUBM
+BIODIVSUBG
+BIODIVSUBC
+BIODIVSUBS
+
+
+INFO from original GAMS data table:					
+*Added 1.000 on the chalet pasture (fabodsbete) for the houses. Assumed 20 ha per house					
+
+***
+
+## 8. BPRN(PR,SDP)	National data for regional product demand parameters
+
+INFO from original GAMS data table:
+* Notes: Elasticities are taken from USMP. Values rounded to the nearest tenth.  Dry milk					
+* elasticity is assumed. Elasticities are assumed equal across regions and are assumed					
+* to hold at the prices and quantities shown.					
+* Livestock subsidies are in Euro and later changed to SEK.					
+* Prices for sugar, egg and eco are updated to 2019					
+* Volum of wild berries is estimated and excluded from fruit					
+* Consumption updated to 2023/2022. Data from SJV					
+
+***
+
+## 9. BPSI_SA(SA,PS)	Subregional prices of infinite elastic products
+INFO from original GAMS data table:
+* COMPSUB is "kompensationsbidraget" (LFA
+
+
+***
+
+## 10. BXR(R,PR,TRD)	Export parameters for regional products
+INFO from original GAMS data table:	
+* Export price for grain and oilgrain is Swedish average producer price 2017-2021, SJV.
+* Export price for rapeseed oil is EU market price 2017-2021 from OECD minus transport 1000 km.
+* Export price for cheese, butter and drymilk is EU market price 2017-2021 from OECD.
+* Export price egg, beef, sheep, poutry and pork is import price minus transport 1000 km.
+* Slaughter marginal is added below for beef and pork.
+
+***
+
+## 11. CONST(IP,AS)	Constraints on crop rotation etc.
+INFO from original GAMS data table:		
+
+***
+
+## 12. DT(RS,RD)	Distance from source region to destination region
+INFO from original GAMS data table:
+* Notes: Distances measured from the following cities: R1: Umea, R2:Bollnas, R3:Stockholm, R4:Goteborg, R5:Vaxjo, R6:Lund.
+
+***
+
+## 13. ECR(R,CR,IP)	Unit input and product coef for regional processing activities
+INFO from original GAMS data table:
+* Notes: Data for oil grain are from JEM 1990:12; P-COST is the difference between sales value and the cost of oil grain; P-COST for dairy products are ATC from Hans Andersson.
+
+***
+
+## 14. ECR2(R,CR,IP)	Unit input and product coef for regional retail activities
+INFO from original GAMS data table:
+
+***
+
+## 15. ECR3(R,CR,IP)	Unit input and product coef for regional production activities
+INFO from original GAMS data table:
+
+***
+
+## 16. MANURE(AS,IP)	NPK for livestock activities
+INFO from original GAMS data table:	Emissions or what?
+
+***
+
+## 17. NSUB(AS,SR)	Potential for national subsidies
+INFO from original GAMS data table:
+
+***
+
+## 18. NUTRIENT(P,NUTX)	Content of nutrients in products (KJ per 100g or g per 100g)
+INFO from original GAMS data table:
+* Not: Data from SJV and Swedish food Agency (Livsmedelsverket
+
+***
+
+## 19. POP(R)	Population separated in regions
+INFO from original GAMS data table:
+
+***
+
+## 20. PRODCOEFC_SA(AS,IP,SA)	Unit input and product coef for crop prod act by support areas
+INFO from original GAMS data table:
+* Data from SJV.
+* The bread grain part of rape is for crop rotation.
+* Data for rye are adjusted in region 5a, 5b and 6s.
+* N and P leakage data from SOIL-NDB.
+
+***
+
+## 21. PRODCOEFC2_PO(AS,IP,PO)	Unit input and product coef for pesticide use by PO8
+INFO from original GAMS data table:
+
+***
+
+## 22. PRODCOEFL_SA(AS,IP,SA)	Unit input and product coef for livestock prod act by support areas
+INFO from original GAMS data table:
+* Data from dbull2 buildings and environmental effects are included in dcows.
+* DAIRYFAC cost 73000 SEK/cow, inv sub 15 % interest rate 3 % on 60 %, depreciation of equipment 10 % and building 4 %, equipment takes 40 % of construction cost. 20 % higher in north.
+* BEEFCFAC cost 10000 SEK/cow, interest rate 4 % on half, depreciation of equipment 10 % and building 2 %, equipment takes 40 % of construction cost.
+* SOWFAC3 cost 35000 SEK/sow (50 sows
+* depreciation of equipment 10 % and building 5 %, equipment takes 50 % of construction cost.
+* PLTRYFAC3 cost 220000 SEK/1000, interest rate 4 % on half, depreciation of equipment 10 % and building 5 %, equipment takes 50 % of construction cost.
+* Costs in northern Sweden are up to 25 % higher than in southern Sweden.
+* PLTRY data from SLU-Info, other data from LES.
+
+***
+
+## 23. UT(IP)	Unit transportation cost per 1000 kilometers
+INFO from original GAMS data table:
+* Notes: Data are based on information from VASTAB, a transport company. Livestock are based on fees from slaughter companies.
+
+***
