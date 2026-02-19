@@ -1,6 +1,5 @@
 data.xlsx is located in SASM\data\ and contains all data required to run SASM.
 
-
 This page serves as a reference for the tables in data.xlsx, including their structure, variables, definitions, and data sources.
 
 ## Contents
