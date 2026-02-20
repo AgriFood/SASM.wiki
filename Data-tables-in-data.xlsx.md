@@ -11,7 +11,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Sets | IN = national inputs<br>SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE |
 | Ancestor of| Dynamic sets INES and INFS.|
 | Source ||
-| Info | - Labor2 V-Gotaland kalk 2023. <br>- Diesel from Lst V-goltland kalk 2019. Price reduced by 1,70 kr/l for tax repayment. <br>- Plastic is include in other var cost. Only storage calculated for now. |
+| Notes | - Labor2 V-Gotaland kalk 2023. <br>- Diesel from Lst V-goltland kalk 2019. Price reduced by 1,70 kr/l for tax repayment. <br>- Plastic is include in other var cost. Only storage calculated for now. |
 
 ***
 
@@ -22,7 +22,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Sets | R = regions<br>IR = regional inputs<br>SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE |
 | Ancestor of | Dynamic sets IRES and IRFS |
 | Source ||
-| Info | - Acreage 2018, eco in proportion to schare of arable land  <br>- INCONVCOV & INCONVECOV are 0.700 + 0.500 from Other variable costs|
+| Notes | - Acreage 2018, eco in proportion to schare of arable land  <br>- INCONVCOV & INCONVECOV are 0.700 + 0.500 from Other variable costs|
 
 ***
 
@@ -33,7 +33,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Sets | IR = regional inputs<br>R = regions |
 | Ancestor of | |
 | Source ||
-| Info | - Data from "Karta foradling o handel SASMREG.xlsx" and "Naringsinnehall livsmedel V7". <br>- Regional distribution of game meat, fish and vegetables needs to be checked.|
+| Notes | - Data from "Karta foradling o handel SASMREG.xlsx" and "Naringsinnehall livsmedel V7". <br>- Regional distribution of game meat, fish and vegetables needs to be checked.|
 
 ***
 
@@ -44,7 +44,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Sets | IR = regional inputs <br> R = regions |
 | Ancestor of | |
 | Source ||
-| Info | - Data labor V-Gotaland kalk 2023 and NPK V-Gotaland kalk 2019. |
+| Notes | - Data labor V-Gotaland kalk 2023 and NPK V-Gotaland kalk 2019. |
 
 ***
 
@@ -55,41 +55,30 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Sets | SR = subregions <br> IS = subregional inputs |
 | Ancestor of | BISF(R,SR,IS) Subegional input supply parameters <br> BIS(R,SR,IS,SDP) Subregional input supply <br> Dynamic sets ISES and ISFS |
 | Source | Swedish Board of Agriculture, 2020 |
-| Comments|  |
+| Notes |  |
 
 ***
 
-## 6. BMR(R,PR,TRD)	Import parameters for regional products
+## 6. BMR(R,PR,TRD)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
+| Data description | Import parameters for regional products |
+| Sets | R = regions <br> PR = regional products <br> TRD = trade parameters: WPRICE, TARIFF, SUBSIDY, MIN, MAX, ADJPRICE |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
-Region by product by parameter.
-
-INFO from original GAMS data table:
-* Import price for grain and oilgrain is export price plus transport cost 1000 km					
-* Import price for rapeseed oil is EU market price 2017-2021 from OECD.					
-* Import price for cheese, butter and drymilk is EU market price 2017-2021 from OECD  plus					
-* transport cost 1000 km.					
-* Import price egg, beef, sheep, poutry and pork is market price 2017-2021 in Sweden. Data from					
-* LRF Uppfoljning					
+| Notes | - Import price for grain and oilgrain is export price plus transport cost 1000 km <br>- Import price for rapeseed oil is EU market price 2017-2021 from OECD. <br>- Import price for cheese, butter and drymilk is EU market price 2017-2021 from OECD  plus transport cost 1000 km. <br>- Import price egg, beef, sheep, poutry and pork is market price 2017-2021 in Sweden. Data from	LRF Uppfoljning. |
 
 ***
 
-## 7. BPN(PN,SDP)	National product demand parameters
+## 7. BPN(PN,SDP)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
+| Data description | National product demand parameters |
+| Sets | PN = national products <br> SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE |
+| Ancestor of | Dynamic sets PNED and PNFD |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | - Added 1.000 on the chalet pasture (fabodsbete) for the houses. Assumed 20 ha per house |
 
-National products by parameter type.
-Values determine the elements of dynamic sets PNED and PNFD.
 
 ### National products (PN):
 | Item | Description | Unit | Comment |
@@ -122,33 +111,16 @@ Values determine the elements of dynamic sets PNED and PNFD.
 | DPTRANR | Dairy processing transfer receipt | Mil SEK |---|
 | CBONDING | Changed bonding of carbon in the soil | 1000 ton |---|
 
-
-INFO from original GAMS data table:					
-* Added 1.000 on the chalet pasture (fabodsbete) for the houses. Assumed 20 ha per house					
-
 ***
 
-## 8. BPRN(PR,SDP)	National data for regional product demand parameters
+## 8. BPRN(PR,SDP)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
+| Data description | National data for regional product demand parameters |
+| Sets | PR = regional products <br> SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE |
+| Ancestor of | BPR(R,PR,SDP)  Regional product demand parameters <br> Dynamic sets PRED and PRFD |
 | Source ||
-| Info | -  <br>-  <br>-  |
-Ancestor of:
-* BPR(R,PR,SDP)  Regional product demand parameters
-
-Values determine the elements of dynamic sets PRED and PRFD.
-
-INFO from original GAMS data table:
-* Notes: Elasticities are taken from USMP. Values rounded to the nearest tenth.  Dry milk					
-* elasticity is assumed. Elasticities are assumed equal across regions and are assumed					
-* to hold at the prices and quantities shown.					
-* Livestock subsidies are in Euro and later changed to SEK.					
-* Prices for sugar, egg and eco are updated to 2019					
-* Volum of wild berries is estimated and excluded from fruit					
-* Consumption updated to 2023/2022. Data from SJV					
+| Notes | - Elasticities are taken from USMP. Values rounded to the nearest tenth.  Dry milk elasticity is assumed. Elasticities are assumed equal across regions and are assumed	to hold at the prices and quantities shown. <br>- Livestock subsidies are in Euro and later changed to SEK. <br>- Prices for sugar, egg and eco are updated to 2019. <br>- Volume of wild berries is estimated and excluded from fruit. <br>- Consumption updated to 2023/2022. Data from SJV. |
 
 ***
 
@@ -159,7 +131,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 Ancestor of:
 * BPSI(SR,PS) Subregional prices of infinite elastic products
 * BPS(R,SR,PS,SDP) Subregional product demand parameters
@@ -179,7 +151,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:	
 * Export price for grain and oilgrain is Swedish average producer price 2017-2021, SJV.
 * Export price for rapeseed oil is EU market price 2017-2021 from OECD minus transport 1000 km.
@@ -196,7 +168,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:		
 
 ***
@@ -208,7 +180,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 * Notes: Distances measured from the following cities: R1: Umea, R2:Bollnas, R3:Stockholm, R4:Goteborg, R5:Vaxjo, R6:Lund.
 
@@ -221,7 +193,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 Positive value implies net use and negative implies net production.
 
 INFO from original GAMS data table:
@@ -236,7 +208,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 
 INFO from original GAMS data table:
 
@@ -249,7 +221,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 
 ***
@@ -261,7 +233,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:	Emissions or what?
 
 ***
@@ -273,7 +245,7 @@ INFO from original GAMS data table:	Emissions or what?
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 
 ***
@@ -285,7 +257,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 * Not: Data from SJV and Swedish food Agency (Livsmedelsverket
 
@@ -298,7 +270,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 
 ***
@@ -310,7 +282,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 * Data from SJV.
 * The bread grain part of rape is for crop rotation.
@@ -326,7 +298,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 
 ***
@@ -338,7 +310,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 * Data from dbull2 buildings and environmental effects are included in dcows.
 * DAIRYFAC cost 73000 SEK/cow, inv sub 15 % interest rate 3 % on 60 %, depreciation of equipment 10 % and building 4 %, equipment takes 40 % of construction cost. 20 % higher in north.
@@ -358,7 +330,7 @@ INFO from original GAMS data table:
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
+| Notes | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 * Notes: Data are based on information from VASTAB, a transport company. Livestock are based on fees from slaughter companies.
 
