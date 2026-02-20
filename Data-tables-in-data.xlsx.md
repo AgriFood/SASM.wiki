@@ -8,7 +8,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | 1 | 2 |
 |---|---|
 | Data description | National input supply parameters |
-| Sets | IN = national inputs; SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE |
+| Sets | IN = national inputs<br>SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE |
 | Ancestor of| Dynamic sets INES and INFS.|
 | Source ||
 | Info | - Labor2 V-Gotaland kalk 2023. <br>- Diesel from Lst V-goltland kalk 2019. Price reduced by 1,70 kr/l for tax repayment. <br>- Plastic is include in other var cost. Only storage calculated for now. |
