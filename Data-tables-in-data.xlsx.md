@@ -15,37 +15,25 @@ This page serves as a reference for the tables in data.xlsx, including their str
 
 ***
 
-## 2. BIR(R,IR,SDP)	Regional input supply parameters
+## 2. BIR(R,IR,SDP)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
+| Data description | Regional input supply parameters |
+| Sets | R = regions<br>IR = regional inputs<br>SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE |
+| Ancestor of | Dynamic sets IRES and IRFS |
 | Source ||
-| Info | -  <br>-  <br>-  |
-
-R = regions; IR = regional inputs; SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE
-
-Values determine the elements of dynamic sets IRES and IRFS.
-
-INFO from original GAMS data table:		
-* Acreage 2018, eco in proportion to schare of arable land
-* INCONVCOV & INCONVECOV are 0.700 + 0.500 from Other variable costs
+| Info | - Acreage 2018, eco in proportion to schare of arable land  <br>- INCONVCOV & INCONVECOV are 0.700 + 0.500 from Other variable costs|
 
 ***
 
-## 3. BIRF(IR,R)	Regional supply of fixed inputs
+## 3. BIRF(IR,R)
 | 1 | 2 |
 |---|---|
-| Sets |  |
+| Data description |Regional supply of fixed inputs|
+| Sets | IR = regional inputs<br>R = regions |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
-IR = regional inputs; R = regions
-
-INFO from original GAMS data table:
-* Data from "Karta foradling o handel SASMREG.xlsx" and "Naringsinnehall livsmedel V7".
-* Regional distribution of game meat, fish and vegetables needs to be checked.
+| Info | - Data from "Karta foradling o handel SASMREG.xlsx" and "Naringsinnehall livsmedel V7". <br>- Regional distribution of game meat, fish and vegetables needs to be checked.|
 
 ***
 
