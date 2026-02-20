@@ -32,8 +32,8 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Data description |Regional supply of fixed inputs|
 | Sets | IR = regional inputs<br>R = regions |
 | Ancestor of | |
-| Source ||
-| Notes | - Data from "Karta foradling o handel SASMREG.xlsx" and "Naringsinnehall livsmedel V7". <br>- Regional distribution of game meat, fish and vegetables needs to be checked.|
+| Source | Data from "Karta foradling o handel SASMREG.xlsx" and "Naringsinnehall livsmedel V7". |
+| Notes | - Regional distribution of game meat, fish and vegetables needs to be checked.|
 
 ***
 
@@ -65,8 +65,8 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Data description | Import parameters for regional products |
 | Sets | R = regions <br> PR = regional products <br> TRD = trade parameters: WPRICE, TARIFF, SUBSIDY, MIN, MAX, ADJPRICE |
 | Ancestor of | |
-| Source ||
-| Notes | - Import price for grain and oilgrain is export price plus transport cost 1000 km <br>- Import price for rapeseed oil is EU market price 2017-2021 from OECD. <br>- Import price for cheese, butter and drymilk is EU market price 2017-2021 from OECD  plus transport cost 1000 km. <br>- Import price egg, beef, sheep, poutry and pork is market price 2017-2021 in Sweden. Data from	LRF Uppfoljning. |
+| Source | Data from LRF Uppfoljning. |
+| Notes | - Import price for grain and oilgrain is export price plus transport cost 1000 km <br>- Import price for rapeseed oil is EU market price 2017-2021 from OECD. <br>- Import price for cheese, butter and drymilk is EU market price 2017-2021 from OECD  plus transport cost 1000 km. <br>- Import price egg, beef, sheep, poutry and pork is market price 2017-2021 in Sweden. |
 
 ***
 
@@ -119,8 +119,8 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Data description | National data for regional product demand parameters |
 | Sets | PR = regional products <br> SDP = supply and demand parameters: PBAR, QBAR, ELAS, MIN, MAX, INTERCEPT, SLOPE |
 | Ancestor of | BPR(R,PR,SDP)  Regional product demand parameters <br> Dynamic sets PRED and PRFD |
-| Source ||
-| Notes | - Elasticities are taken from USMP. Values rounded to the nearest tenth.  Dry milk elasticity is assumed. Elasticities are assumed equal across regions and are assumed	to hold at the prices and quantities shown. <br>- Livestock subsidies are in Euro and later changed to SEK. <br>- Prices for sugar, egg and eco are updated to 2019. <br>- Volume of wild berries is estimated and excluded from fruit. <br>- Consumption updated to 2023/2022. Data from SJV. |
+| Source | Data from SJV. |
+| Notes | - Elasticities are taken from USMP. Values rounded to the nearest tenth.  Dry milk elasticity is assumed. Elasticities are assumed equal across regions and are assumed	to hold at the prices and quantities shown. <br>- Livestock subsidies are in Euro and later changed to SEK. <br>- Prices for sugar, egg and eco are updated to 2019. <br>- Volume of wild berries is estimated and excluded from fruit. <br>- Consumption updated to 2023/2022. |
 
 ***
 
@@ -141,8 +141,8 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Data description | Export parameters for regional products |
 | Sets | R = regions <br> PR = regional products <br> TRD = trade parameters: WPRICE, TARIFF, SUBSIDY, MIN, MAX, ADJPRICE |
 | Ancestor of | |
-| Source ||
-| Notes | - Export price for grain and oilgrain is Swedish average producer price 2017-2021, SJV. <br>- Export price for rapeseed oil is EU market price 2017-2021 from OECD minus transport 1000 km. <br>- Export price for cheese, butter and drymilk is EU market price 2017-2021 from OECD. <br>- Export price egg, beef, sheep, poutry and pork is import price minus transport 1000 km. <br>- Slaughter marginal is added below for beef and pork. |
+| Source | Export price for grain and oilgrain is Swedish average producer price 2017-2021, SJV. <br> Export price for rapeseed oil is EU market price 2017-2021 from OECD minus transport 1000 km. <br> Export price for cheese, butter and drymilk is EU market price 2017-2021 from OECD. |
+| Notes | - Export price egg, beef, sheep, poutry and pork is import price minus transport 1000 km. <br>- Slaughter marginal is added below for beef and pork. |
 
 ***
 
@@ -174,8 +174,8 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | Data description | Unit input and product coef for regional processing activities |
 | Sets | R = regions <br> CR = processing activities, regional <br> IP = inputs and products |
 | Ancestor of | |
-| Source ||
-| Notes | - Data for oil grain are from JEM 1990:12 <br>- P-COST is the difference between sales value and the cost of oil grain <br>- P-COST for dairy products are ATC from Hans Andersson. <br>- Positive value implies net use and negative implies net production.|
+| Source | Data for oil grain are from JEM 1990:12 <br> P-COST for dairy products are ATC from Hans Andersson. |
+| Notes | - P-COST is the difference between sales value and the cost of oil grain <br>- Positive value implies net use and negative implies net production.|
 
 ***
 
