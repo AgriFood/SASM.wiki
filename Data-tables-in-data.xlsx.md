@@ -124,142 +124,113 @@ This page serves as a reference for the tables in data.xlsx, including their str
 
 ***
 
-## 9. BPSI_SA(SA,PS)	Subregional prices of infinite elastic products
+## 9. BPSI_SA(SA,PS)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
+| Data description | Subregional prices of infinite elastic products |
+| Sets | SA = support areas <br> PS = subregional products |
+| Ancestor of | BPSI(SR,PS) Subregional prices of infinite elastic products <br> BPS(R,SR,PS,SDP) Subregional product demand parameters <br> Dynamic sets PSED and PSFD |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-Ancestor of:
-* BPSI(SR,PS) Subregional prices of infinite elastic products
-* BPS(R,SR,PS,SDP) Subregional product demand parameters
-Values determine the elements of dynamic sets PSED and PSFD.
-
-
-INFO from original GAMS data table:
-* COMPSUB is "kompensationsbidraget" (LFA
-
+| Notes | - COMPSUB is "kompensationsbidraget" (ANC) |
 
 ***
 
-## 10. BXR(R,PR,TRD)	Export parameters for regional products
+## 10. BXR(R,PR,TRD)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
+| Data description | Export parameters for regional products |
+| Sets | R = regions <br> PR = regional products <br> TRD = trade parameters: WPRICE, TARIFF, SUBSIDY, MIN, MAX, ADJPRICE |
 | Ancestor of | |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:	
-* Export price for grain and oilgrain is Swedish average producer price 2017-2021, SJV.
-* Export price for rapeseed oil is EU market price 2017-2021 from OECD minus transport 1000 km.
-* Export price for cheese, butter and drymilk is EU market price 2017-2021 from OECD.
-* Export price egg, beef, sheep, poutry and pork is import price minus transport 1000 km.
-* Slaughter marginal is added below for beef and pork.
+| Notes | - Export price for grain and oilgrain is Swedish average producer price 2017-2021, SJV. <br>- Export price for rapeseed oil is EU market price 2017-2021 from OECD minus transport 1000 km. <br>- Export price for cheese, butter and drymilk is EU market price 2017-2021 from OECD. <br>- Export price egg, beef, sheep, poutry and pork is import price minus transport 1000 km. <br>- Slaughter marginal is added below for beef and pork. |
 
 ***
 
-## 11. CONST(IP,AS)	Constraints on crop rotation etc.
+## 11. CONST(IP,AS)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
+| Data description | Constraints on crop rotation etc. |
+| Sets | IP = inputs and products <br> AS = crop and livestock production activities |
+| Ancestor of | EAS(R,SR,AS,IP) Unit input and product coef for subregional crop and livestock prod act |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:		
+| Notes | |
 
 ***
 
-## 12. DT(RS,RD)	Distance from source region to destination region
+## 12. DT(RS,RD)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
+| Data description | Distance from source region to destination region |
+| Sets | RS = source regions, alias R <br> RD = destination regions, alias R |
+| Ancestor of | CT(RS,RD,IR) Unit transportation cost |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
-* Notes: Distances measured from the following cities: R1: Umea, R2:Bollnas, R3:Stockholm, R4:Goteborg, R5:Vaxjo, R6:Lund.
+| Notes | - Distances measured from the following cities: R1: Umea, R2:Bollnas, R3:Stockholm, R4:Goteborg, R5:Vaxjo, R6:Lund. |
 
 ***
 
-## 13. ECR(R,CR,IP)	Unit input and product coef for regional processing activities
+## 13. ECR(R,CR,IP)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
+| Data description | Unit input and product coef for regional processing activities |
+| Sets | R = regions <br> CR = processing activities, regional <br> IP = inputs and products |
 | Ancestor of | |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-Positive value implies net use and negative implies net production.
-
-INFO from original GAMS data table:
-* Notes: Data for oil grain are from JEM 1990:12; P-COST is the difference between sales value and the cost of oil grain; P-COST for dairy products are ATC from Hans Andersson.
+| Notes | - Data for oil grain are from JEM 1990:12 <br>- P-COST is the difference between sales value and the cost of oil grain <br>- P-COST for dairy products are ATC from Hans Andersson. <br>- Positive value implies net use and negative implies net production.|
 
 ***
 
-## 14. ECR2(R,CR,IP)	Unit input and product coef for regional retail activities
+## 14. ECR2(R,CR,IP)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
+| Data description | Unit input and product coef for regional retail activities |
+| Sets | R = regions <br> CR = processing activities, regional <br> IP = inputs and products |
 | Ancestor of | |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-
-INFO from original GAMS data table:
+| Notes ||
 
 ***
 
-## 15. ECR3(R,CR,IP)	Unit input and product coef for regional production activities
+## 15. ECR3(R,CR,IP)
 | 1 | 2 |
 |---|---|
-| Data description |  |
+| Data description | Unit input and product coef for regional production activities |
 | Sets |  |
 | Ancestor of | |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
+| Notes ||
 
 ***
 
-## 16. MANURE(AS,IP)	NPK for livestock activities
+## 16. MANURE(AS,IP)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
+| Data description | NPK for livestock activities |
+| Sets | AS = Crop and livestock production activities <br> IP = inputs and products |
 | Ancestor of | |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:	Emissions or what?
+| Notes | - Are these emissions? |
 
 ***
 
-## 17. NSUB(AS,SR)	Potential for national subsidies
+## 17. NSUB(AS,SR)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
+| Data description | Potential for national subsidies |
+| Sets | AS = Crop and livestock production activities <br> SR = subregions |
 | Ancestor of | |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
+| Notes ||
 
 ***
 
-## 18. NUTRIENT(P,NUTX)	Content of nutrients in products (KJ per 100g or g per 100g)
+## 18. NUTRIENT(P,NUTX)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
-| Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
-* Not: Data from SJV and Swedish food Agency (Livsmedelsverket
+| Data description | Content of nutrients in products (KJ per 100g or g per 100g) |
+| Sets | P = products <br> NUTX = elements in NUTRIENT |
+| Ancestor of | NUTRIENT(P,NUTX) Content of nutrients in products |
+| Source | Swedish Board of Agriculture <br> Swedish Food Agency|
+| Notes | |
 
 ***
 
