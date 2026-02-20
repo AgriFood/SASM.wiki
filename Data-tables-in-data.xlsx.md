@@ -37,43 +37,32 @@ This page serves as a reference for the tables in data.xlsx, including their str
 
 ***
 
-## 4. BIRI(IR,R)	Regional prices of inputs with infinite price elasticity
+## 4. BIRI(IR,R)
 | 1 | 2 |
 |---|---|
-| Sets |  |
+| Data description | Regional prices of inputs with infinite price elasticity |
+| Sets | IR = regional inputs <br> R = regions |
 | Ancestor of | |
 | Source ||
-| Info | -  <br>-  <br>-  |
-IR = regional inputs; R = regions
-
-INFO from original GAMS data table:
-* Data labor V-Gotaland kalk 2023 and NPK V-Gotaland kalk 2019.
+| Info | - Data labor V-Gotaland kalk 2023 and NPK V-Gotaland kalk 2019. |
 
 ***
 
-## 5. BISFA(SR,IS)	Subregional supply of fixed inputs
+## 5. BISFA(SR,IS)
 | 1 | 2 |
 |---|---|
-| Sets |  |
-| Ancestor of | |
-| Source ||
-| Info | -  <br>-  <br>-  |
-SR = subregions; IS = subregional inputs
-
-Ancestor of:
-* BISF(R,SR,IS) Subegional input supply parameters
-* BIS(R,SR,IS,SDP) Subregional input supply
-
-Values determine the elements of dynamic sets ISES and ISFS.
-
-INFO from original GAMS data table:
-* Data from Jordbruksverket for 2020
+| Data description | Subregional supply of fixed inputs |
+| Sets | SR = subregions <br> IS = subregional inputs |
+| Ancestor of | BISF(R,SR,IS) Subegional input supply parameters <br> BIS(R,SR,IS,SDP) Subregional input supply <br> Dynamic sets ISES and ISFS |
+| Source | Swedish Board of Agriculture, 2020 |
+| Comments|  |
 
 ***
 
 ## 6. BMR(R,PR,TRD)	Import parameters for regional products
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -93,6 +82,7 @@ INFO from original GAMS data table:
 ## 7. BPN(PN,SDP)	National product demand parameters
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -141,6 +131,7 @@ INFO from original GAMS data table:
 ## 8. BPRN(PR,SDP)	National data for regional product demand parameters
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -164,6 +155,7 @@ INFO from original GAMS data table:
 ## 9. BPSI_SA(SA,PS)	Subregional prices of infinite elastic products
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -183,6 +175,7 @@ INFO from original GAMS data table:
 ## 10. BXR(R,PR,TRD)	Export parameters for regional products
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -199,6 +192,7 @@ INFO from original GAMS data table:
 ## 11. CONST(IP,AS)	Constraints on crop rotation etc.
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -210,6 +204,7 @@ INFO from original GAMS data table:
 ## 12. DT(RS,RD)	Distance from source region to destination region
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -222,6 +217,7 @@ INFO from original GAMS data table:
 ## 13. ECR(R,CR,IP)	Unit input and product coef for regional processing activities
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -236,6 +232,7 @@ INFO from original GAMS data table:
 ## 14. ECR2(R,CR,IP)	Unit input and product coef for regional retail activities
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -248,6 +245,7 @@ INFO from original GAMS data table:
 ## 15. ECR3(R,CR,IP)	Unit input and product coef for regional production activities
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -259,6 +257,7 @@ INFO from original GAMS data table:
 ## 16. MANURE(AS,IP)	NPK for livestock activities
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -270,6 +269,7 @@ INFO from original GAMS data table:	Emissions or what?
 ## 17. NSUB(AS,SR)	Potential for national subsidies
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -281,6 +281,7 @@ INFO from original GAMS data table:
 ## 18. NUTRIENT(P,NUTX)	Content of nutrients in products (KJ per 100g or g per 100g)
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -293,6 +294,7 @@ INFO from original GAMS data table:
 ## 19. POP(R)	Population separated in regions
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -304,6 +306,7 @@ INFO from original GAMS data table:
 ## 20. PRODCOEFC_SA(AS,IP,SA)	Unit input and product coef for crop prod act by support areas
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -319,6 +322,7 @@ INFO from original GAMS data table:
 ## 21. PRODCOEFC2_PO(AS,IP,PO)	Unit input and product coef for pesticide use by PO8
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -330,6 +334,7 @@ INFO from original GAMS data table:
 ## 22. PRODCOEFL_SA(AS,IP,SA)	Unit input and product coef for livestock prod act by support areas
 | 1 | 2 |
 |---|---|
+| Data description |  |
 | Sets |  |
 | Ancestor of | |
 | Source ||
@@ -347,6 +352,13 @@ INFO from original GAMS data table:
 ***
 
 ## 23. UT(IP)	Unit transportation cost per 1000 kilometers
+| 1 | 2 |
+|---|---|
+| Data description |  |
+| Sets |  |
+| Ancestor of | |
+| Source ||
+| Info | -  <br>-  <br>-  |
 INFO from original GAMS data table:
 * Notes: Data are based on information from VASTAB, a transport company. Livestock are based on fees from slaughter companies.
 
