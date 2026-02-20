@@ -194,7 +194,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | 1 | 2 |
 |---|---|
 | Data description | Unit input and product coef for regional production activities |
-| Sets |  |
+| Sets | R = regions <br> CR = processing activities, regional <br> IP = inputs and products |
 | Ancestor of | |
 | Source ||
 | Notes ||
