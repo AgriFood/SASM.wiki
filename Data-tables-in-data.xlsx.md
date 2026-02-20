@@ -162,7 +162,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 |---|---|
 | Data description | Distance from source region to destination region |
 | Sets | RS = source regions, alias R <br> RD = destination regions, alias R |
-| Ancestor of | CT(RS,RD,IR) Unit transportation cost |
+| Ancestor of |  |
 | Source ||
 | Notes | - Distances measured from the following cities: R1: Umea, R2:Bollnas, R3:Stockholm, R4:Goteborg, R5:Vaxjo, R6:Lund. |
 
@@ -216,7 +216,7 @@ This page serves as a reference for the tables in data.xlsx, including their str
 | 1 | 2 |
 |---|---|
 | Data description | Potential for national subsidies |
-| Sets | AS = Crop and livestock production activities <br> SR = subregions |
+| Sets | AS = crop and livestock production activities <br> SR = subregions |
 | Ancestor of | |
 | Source ||
 | Notes ||
@@ -234,75 +234,57 @@ This page serves as a reference for the tables in data.xlsx, including their str
 
 ***
 
-## 19. POP(R)	Population separated in regions
+## 19. POP(R)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
+| Data description | Population separated in regions |
+| Sets | R = regions |
 | Ancestor of | |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
+| Notes ||
 
 ***
 
-## 20. PRODCOEFC_SA(AS,IP,SA)	Unit input and product coef for crop prod act by support areas
+## 20. PRODCOEFC_SA(AS,IP,SA)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
-| Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
-* Data from SJV.
-* The bread grain part of rape is for crop rotation.
-* Data for rye are adjusted in region 5a, 5b and 6s.
-* N and P leakage data from SOIL-NDB.
+| Data description | Unit input and product coef for crop prod act by support areas |
+| Sets | AS = crop and livestock production activities <br> IP = inputs and products <br> SA = support areas |
+| Ancestor of | PRODCOEF(AS,IP,SR) Unit input and product coef <br> EAS(R,SR,AS,IP) Unit input and product coefficients |
+| Source | Swedish Board of Agriculture <br> SOIL-NDB (N and P leakage data)|
+| Notes | - The bread grain part of rape is for crop rotation. <br>- Data for rye are adjusted in region 5a, 5b and 6s. <br>-  |
 
 ***
 
-## 21. PRODCOEFC2_PO(AS,IP,PO)	Unit input and product coef for pesticide use by PO8
+## 21. PRODCOEFC2_PO(AS,IP,PO)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
+| Data description | Unit input and product coef for pesticide use by PO8 |
+| Sets | AS = crop and livestock production activities <br> IP = inputs and products <br> PO = production areas (PO8) |
+| Ancestor of | PRODCOEF(AS,IP,SR) Unit input and product coef <br> EAS(R,SR,AS,IP) Unit input and product coefficients |
 | Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
+| Notes ||
 
 ***
 
-## 22. PRODCOEFL_SA(AS,IP,SA)	Unit input and product coef for livestock prod act by support areas
+## 22. PRODCOEFL_SA(AS,IP,SA)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
-| Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
-* Data from dbull2 buildings and environmental effects are included in dcows.
-* DAIRYFAC cost 73000 SEK/cow, inv sub 15 % interest rate 3 % on 60 %, depreciation of equipment 10 % and building 4 %, equipment takes 40 % of construction cost. 20 % higher in north.
-* BEEFCFAC cost 10000 SEK/cow, interest rate 4 % on half, depreciation of equipment 10 % and building 2 %, equipment takes 40 % of construction cost.
-* SOWFAC3 cost 35000 SEK/sow (50 sows
-* depreciation of equipment 10 % and building 5 %, equipment takes 50 % of construction cost.
-* PLTRYFAC3 cost 220000 SEK/1000, interest rate 4 % on half, depreciation of equipment 10 % and building 5 %, equipment takes 50 % of construction cost.
-* Costs in northern Sweden are up to 25 % higher than in southern Sweden.
-* PLTRY data from SLU-Info, other data from LES.
+| Data description | Unit input and product coef for livestock prod act by support areas |
+| Sets | AS = crop and livestock production activities <br> IP = inputs and products <br> SA = support areas |
+| Ancestor of | PRODCOEF(AS,IP,SR) Unit input and product coef <br> EAS(R,SR,AS,IP) Unit input and product coefficients |
+| Source | PLTRY data from SLU-Info, other data from LES. |
+| Notes | - Data from dbull2 buildings and environmental effects are included in dcows. <br>- DAIRYFAC cost 73000 SEK/cow, inv sub 15 % interest rate 3 % on 60 %, depreciation of equipment 10 % and building 4 %, equipment takes 40 % of construction cost. 20 % higher in north. <br>- BEEFCFAC cost 10000 SEK/cow, interest rate 4 % on half, depreciation of equipment 10 % and building 2 %, equipment takes 40 % of construction cost. <br>- SOWFAC3 cost 35000 SEK/sow (50 sows), depreciation of equipment 10 % and building 5 %, equipment takes 50 % of construction cost.  <br>- PLTRYFAC3 cost 220000 SEK/1000, interest rate 4 % on half, depreciation of equipment 10 % and building 5 %, equipment takes 50 % of construction cost. <br>- Costs in northern Sweden are up to 25 % higher than in southern Sweden. |
 
 ***
 
-## 23. UT(IP)	Unit transportation cost per 1000 kilometers
+## 23. UT(IP)
 | 1 | 2 |
 |---|---|
-| Data description |  |
-| Sets |  |
-| Ancestor of | |
-| Source ||
-| Notes | -  <br>-  <br>-  |
-INFO from original GAMS data table:
-* Notes: Data are based on information from VASTAB, a transport company. Livestock are based on fees from slaughter companies.
+| Data description | Unit transportation cost per 1000 kilometers |
+| Sets | IP = inpurts and products |
+| Ancestor of | CT(RS,RD,IR) Unit transportation cost |
+| Source | Data are based on information from VASTAB, a transport company. <br> Livestock are based on fees from slaughter companies.|
+| Notes ||
 
 ***
