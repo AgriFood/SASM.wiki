@@ -1,0 +1,1 @@
+[Installera GAMS och Git, hämta koden, öppna i GAMS Studio och kör baseline.]
